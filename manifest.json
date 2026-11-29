@@ -1,5 +1,5 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "changelog": "",
   "files": [
     {
@@ -318,11 +318,6 @@
       "sha1": "bc902bd297c54d50b1ed7ffd2036464c970b0703"
     },
     {
-      "path": "mods/warezdeath-menu-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/warezdeath-menu-1.0.0.jar",
-      "sha1": "bce6c7865559b357d740f0fbcc123998db2dd574"
-    },
-    {
       "path": "mods/fullmap-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/fullmap-1.0.0.jar",
       "sha1": "bbf6759032d28609d9b8edefd29823b2c3839cbc"
@@ -386,6 +381,11 @@
       "path": "mods/dificultades-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/dificultades-1.0.0.jar",
       "sha1": "2f07e2c6c8e5545debb90f0eb8425c342dedf139"
+    },
+    {
+      "path": "mods/warezdeath-menu-1_0_0 (2).jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/warezdeath-menu-1_0_0%20(2).jar",
+      "sha1": "b506a92863a03abfac81d23b8f59a2237af205f2"
     }
   ]
 }
