@@ -1,5 +1,5 @@
 {
-  "version": "1.0.43",
+  "version": "1.0.44",
   "changelog": "",
   "files": [
     {
@@ -386,6 +386,21 @@
       "path": "mods/warezdeath-menu-1_0_0.jar",
       "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/warezdeath-menu-1_0_0.jar",
       "sha1": "b506a92863a03abfac81d23b8f59a2237af205f2"
+    },
+    {
+      "path": "mods/festivities-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/festivities-1.0.2.jar",
+      "sha1": "e0fa71947cc9a3e6f12bd0951c7d52bd3c83a878"
+    },
+    {
+      "path": "mods/winterly-0.11.2+1.21.jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/winterly-0.11.2%2B1.21.jar",
+      "sha1": "ff7d4a3f8849f5cc4be252c526aeb83dbe32bb11"
+    },
+    {
+      "path": "mods/animalx_christmas-1.1.0-fabric-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/animalx_christmas-1.1.0-fabric-1.21.1.jar",
+      "sha1": "5f90a862b40e2870062c6d928593d22b6c757667"
     }
   ]
 }
