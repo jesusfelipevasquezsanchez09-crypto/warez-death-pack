@@ -1,5 +1,5 @@
 {
-  "version": "1.0.41",
+  "version": "1.0.42",
   "changelog": "",
   "files": [
     {
@@ -383,8 +383,8 @@
       "sha1": "2f07e2c6c8e5545debb90f0eb8425c342dedf139"
     },
     {
-      "path": "mods/warezdeath-menu-1_0_0 (2).jar",
-      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/warezdeath-menu-1_0_0%20(2).jar",
+      "path": "mods/warezdeath-menu-1_0_0.jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/warezdeath-menu-1_0_0.jar",
       "sha1": "b506a92863a03abfac81d23b8f59a2237af205f2"
     }
   ]
