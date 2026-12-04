@@ -1,5 +1,5 @@
 {
-  "version": "1.0.45",
+  "version": "1.0.46",
   "changelog": "",
   "files": [
     {
@@ -401,6 +401,11 @@
       "path": "mods/animalx_christmas-1.1.0-fabric-1.21.1.jar",
       "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/animalx_christmas-1.1.0-fabric-1.21.1.jar",
       "sha1": "5f90a862b40e2870062c6d928593d22b6c757667"
+    },
+    {
+      "path": "mods/santa-npc-1.7.1.jar",
+      "url": "https://raw.githubusercontent.com/jesusfelipevasquezsanchez09-crypto/warez-death-pack/main/pack/mods/santa-npc-1.7.1.jar",
+      "sha1": "7115e5638814655ade25430b1ef68c4d142a9868"
     }
   ]
 }
