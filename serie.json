@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "notes": "PRUEBA",
+  "date": "2026-12-05T08:01:47Z",
+  "files": [
+    {
+      "path": "mods/alcocraftplus-1.21.1-2.1.2-fabric.jar",
+      "sha256": "a92c3c83dbb140fda02fac3bea26db6904cc29517eb720cfcf7b363c75955694",
+      "size": 284278,
+      "modId": "alcocraftplus"
+    },
+    {
+      "path": "mods/animalx_christmas-1.1.0-fabric-1.21.1.jar",
+      "sha256": "88f2466abb2be37e38b927041a5bc50a26cfbfa4f05f54cef4f0d144609bf994",
+      "size": 294633,
+      "modId": "animalx_christmas"
+    },
+    {
+      "path": "mods/architectury-13.0.11-fabric.jar",
+      "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
+      "size": 600921,
+      "modId": "architectury"
+    },
+    {
+      "path": "mods/automobility-0.5.0.h+1.21.1-fabric.jar",
+      "sha256": "a301296994a7ab048429d8d320f917667df415de9e39aa1abf81b1ff3cde4cc1",
+      "size": 1323587,
+      "modId": "automobility"
+    },
+    {
+      "path": "mods/BagOfHolding-v21.1.2-1.21.1-Fabric.jar",
+      "sha256": "6cab4e79a61062e60e75fd43df75275559f1986f3f76b795de51e4d2ae874c7d",
+      "size": 255254,
+      "modId": "bagofholding"
+    },
+    {
+      "path": "mods/BetterAnimationsCollection-v21.1.1-1.21.1-Fabric.jar",
+      "sha256": "91ae6d2445e8a83acf6c85e026b15debe7ffb8f73edf868fafdfffa9eec1af23",
+      "size": 188331,
+      "modId": "betteranimationscollection"
+    },
+    {
+      "path": "mods/boxeo-1.0.0.jar",
+      "sha256": "4fc1eccd3961f791fe46fc022359a9b984554854cb0032afc18595abdc07128d",
+      "size": 401838,
+      "modId": "boxeo"
+    },
+    {
+      "path": "mods/brrp-fabric-1.0.4-1.21.1.jar",
+      "sha256": "92eeaa68eb22020a1de1d0cba1e50c4eb7dbb0d31dbdfb98d833923bdee31ecd",
+      "size": 200631,
+      "modId": "brrp_v1"
+    },
+    {
+      "path": "mods/Chunky-Fabric-1.4.23.jar",
+      "sha256": "3412b170247dde7351e0945d857e713bedf6fae05ab300aa74d06ffbde0ca07e",
+      "size": 342979,
+      "modId": "chunky"
+    },
+    {
+      "path": "mods/CinematicaWarez-1.0.0.jar",
+      "sha256": "3bbea9249caeb3dce7e41a9f7336486ed819ca9a11a4edd7deac8dd678fe32de",
+      "size": 8684,
+      "modId": "cinematicawarez"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-fabric.jar",
+      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+      "size": 1157166,
+      "modId": "cloth-config"
+    },
+    {
+      "path": "mods/codxlib-1.6.1-fabric+1.21.1.jar",
+      "sha256": "11338b8c05b6a4c4698ff6dee5c60bb6e48b8c45e98c08dff2b5fbad432be795",
+      "size": 197173,
+      "modId": "codxlib"
+    },
+    {
+      "path": "mods/common-networking-fabric-1.0.21-1.21.1.jar",
+      "sha256": "87dc5bc3fe57b7e0f88cea0e9a05b414cedcf2fcf0276758ef9ca7e3fb3d462b",
+      "size": 26543,
+      "modId": "commonnetworking"
+    },
+    {
+      "path": "mods/cpmskin-1.1.0.jar",
+      "sha256": "9b10ed302c8010cfb34b0965207c0b2fa88d30de8df9f038d0585bf6eaa36ec6",
+      "size": 30816,
+      "modId": "cpmskin"
+    },
+    {
+      "path": "mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+      "sha256": "d6544dfc5b04809a7cc83e2eb71e463bb7be2846a3207a5f0627b47653046a94",
+      "size": 2845602,
+      "modId": "cpm"
+    },
+    {
+      "path": "mods/dado_eventos-1.0.0.jar",
+      "sha256": "e10e838c9c82cc5fee3b89c6f4c27deaa90029725e61a9d9cc68c07a2ccd9361",
+      "size": 10815367,
+      "modId": "dado_eventos"
+    },
+    {
+      "path": "mods/dificultades-1.0.0.jar",
+      "sha256": "cd8c131c358b2719d7db879ce8658ee4c7eb492654e3d2798aebacfb0a372951",
+      "size": 1624137,
+      "modId": "dificultades"
+    },
+    {
+      "path": "mods/drinkbeer-fabric-1.2.0-fabric.14.jar",
+      "sha256": "b8251af91409a65d3efaac5bd6254fd27b570d46b5cb9d7737413c43cdd82918",
+      "size": 1502043,
+      "modId": "drinkbeer"
+    },
+    {
+      "path": "mods/fabric-api-0.116.17+1.21.1.jar",
+      "sha256": "79ac44b40780acbd884b34c50be1e39af682847e5f5cb3b1fddeeaa768dce800",
+      "size": 2452735,
+      "modId": "fabric-api"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
+      "sha256": "620c2709be2a262b837cf976f6f85f6eda80a56af2ba4242e0bdc83a60fee7a5",
+      "size": 8142858,
+      "modId": "fabric-language-kotlin"
+    },
+    {
+      "path": "mods/festivities-1.0.2.jar",
+      "sha256": "fd50b20b35812e7d011260afb59e3070a802742a1b5373ef0f96195327123999",
+      "size": 2736049,
+      "modId": "festivities"
+    },
+    {
+      "path": "mods/fiw-anticheat-fabric-1.21.1-2.1.0.jar",
+      "sha256": "a3e79473f483b7303b384ee747d577c3e958d55fcb7c8ed0a51a3d42dcf3a349",
+      "size": 3154152,
+      "modId": "fiw-mods-api"
+    },
+    {
+      "path": "mods/fogatadedsafio2-1.0.0.jar",
+      "sha256": "b4d24e7af7660419de221fb12024a7f4eb3032a4c049ecdf466fef61175ef57e",
+      "size": 113836,
+      "modId": "fogatadedsafio2"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+      "size": 633065,
+      "modId": "forgeconfigapiport"
+    },
+    {
+      "path": "mods/fullmap-1.0.0.jar",
+      "sha256": "edeaff7a7251d7b6d88fdba324f7cb3ec18389a523cb9dc9054a01a777719b0b",
+      "size": 26530,
+      "modId": "fullmap"
+    },
+    {
+      "path": "mods/furnish-29.jar",
+      "sha256": "9f3dcf4f66a1c5c364b7ad43a07d60107707c9728126ab88327497cb5bf7c2f6",
+      "size": 2643700,
+      "modId": "furnish"
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+1.21.jar",
+      "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f",
+      "size": 2387721,
+      "modId": "fzzy_config"
+    },
+    {
+      "path": "mods/gargantua-1.8.2.jar",
+      "sha256": "6092d187267d6b7099b3bb18101198b95b5aff7ceafaee6ad4f721387473ec03",
+      "size": 1987219,
+      "modId": "gargantua"
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.1-4.9.4.jar",
+      "sha256": "f3768120712d23be21e258ebd3a9f3305ff5ca7f1b900cd384b083788fba4a72",
+      "size": 669112,
+      "modId": "geckolib"
+    },
+    {
+      "path": "mods/grieta-1.0.0.jar",
+      "sha256": "16c279fc3e2c0bf865c5148b277cdd7c6d6453d9cf1eb37d5a9c757ce4601fde",
+      "size": 15165998,
+      "modId": "grieta"
+    },
+    {
+      "path": "mods/historia-grac-1.0.0.jar",
+      "sha256": "8cc77a31886188efb8fd86bd66e64f06c1025d0e5fb7486b1d31ca73a58e9009",
+      "size": 17770376,
+      "modId": "historia_grac"
+    },
+    {
+      "path": "mods/immersive-hotbar-1.2.2-1.21-1.21.1.jar",
+      "sha256": "d76aa3215ad06c8bbda8a011e482dd7a57ba5c7a0a0f8a1995ec41e39cf53efa",
+      "size": 124688,
+      "modId": "immersive-hotbar"
+    },
+    {
+      "path": "mods/immersive_aircraft-1.5.2+1.21.1-fabric.jar",
+      "sha256": "cb12055567ab0cbc57e79f3fe05314a9ff23f34465e7f422bef261348b5aab11",
+      "size": 2459002,
+      "modId": "immersive_aircraft"
+    },
+    {
+      "path": "mods/immersive_armors-1.7.6+1.21.1-fabric.jar",
+      "sha256": "33b2c6828579480bd778487bb1920d45284cffb3be6731fdee944ce9eebf135d",
+      "size": 1262873,
+      "modId": "immersive_armors"
+    },
+    {
+      "path": "mods/immersive_paintings-fabric-1.21.1-0.7.9.jar",
+      "sha256": "234d06ba52d3bbb9195df6e4e77992676d8e7032897c84f53306897696901407",
+      "size": 5520603,
+      "modId": "immersive_paintings"
+    },
+    {
+      "path": "mods/immersivemessages-fabric-1.0.18-1.21.1.jar",
+      "sha256": "46f2f450743e1c64a3ffbe4bef4211b2e9e6813401d29a284492ca210086df53",
+      "size": 1946502,
+      "modId": "immersivemessages"
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+      "size": 786695,
+      "modId": "konkrete"
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+      "size": 797454,
+      "modId": "lithium"
+    },
+    {
+      "path": "mods/lootbeams-3.6.1-mc1.21-.1.jar",
+      "sha256": "a17f7955de23a29fc781522127f0a6bc95ee1a11b7e73f453945e615d903cf9f",
+      "size": 517762,
+      "modId": "lootbeams"
+    },
+    {
+      "path": "mods/LuckPerms-Fabric-5.4.140 (1).jar",
+      "sha256": "3e17d490f87761c174478f68860367610a473ff5c2a9a9daad608773bf0e81bc",
+      "size": 1574861,
+      "modId": "luckperms"
+    },
+    {
+      "path": "mods/lumiereplay-0.7.1.jar",
+      "sha256": "ac7530c84bec886726ffa25fb1755bff7195adf3f1564d169670a67bcbb0c663",
+      "size": 800709,
+      "modId": "lumiereplay"
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
+      "sha256": "73d3f1f7b8a78c274919280161eefa36a3486f6b343e27f2bdd055ecf9a1da95",
+      "size": 2087232,
+      "modId": "mcwfurnitures"
+    },
+    {
+      "path": "mods/mcw-lights-1.1.5-mc1.21.1fabric.jar",
+      "sha256": "a5743a24da303ec6ef259dc3d53e4f0eb2bfccbb3ecc3f223dbeb1714e457f32",
+      "size": 514085,
+      "modId": "mcwlights"
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha256": "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+      "size": 188035,
+      "modId": "melody"
+    },
+    {
+      "path": "mods/mesa.jar",
+      "sha256": "ef40b119e209c432c94b339fed0bbbe0ab8fada104e4cf1c1a95d4c05d35c9d0",
+      "size": 142733,
+      "modId": "fogatadedsafio2_banmenu"
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "size": 471258,
+      "modId": "modernfix"
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "size": 975846,
+      "modId": "modmenu"
+    },
+    {
+      "path": "mods/morpher-1.1.5.jar",
+      "sha256": "c6aca98b3d3923b51ad81f1952dd8bf5a7b9092c0a7febd2a26abda92b0633fc",
+      "size": 393390,
+      "modId": "morpher"
+    },
+    {
+      "path": "mods/newitems-1.0.0.jar",
+      "sha256": "f34d87a347a7ff79c55ca34c18367b94aca63ad5e596ae70726609c3d950740e",
+      "size": 10589,
+      "modId": "newitems"
+    },
+    {
+      "path": "mods/Nirvana Lib-fabric-1.21.1-2.2.0.jar",
+      "sha256": "4b5d1a75c81f45440d41e922143658caec0e8056f5c63c43d689fc7999e6c397",
+      "size": 1302950,
+      "modId": "nirvana_lib"
+    },
+    {
+      "path": "mods/octarion-1.0.0.jar",
+      "sha256": "3b7ea61189192b98fb8661d56b8ae280b12bb447c8866e5076db46178666edb8",
+      "size": 2054584,
+      "modId": "octarion"
+    },
+    {
+      "path": "mods/OctoLib-FABRIC-0.6.2+1.21.jar",
+      "sha256": "73dc2af050c46a1501421593296570ec6dcb3824927fbff9c44ac032e5548da5",
+      "size": 543254,
+      "modId": "octolib"
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "size": 232325,
+      "modId": "placeholder-api"
+    },
+    {
+      "path": "mods/Platform-fabric-1.21.1-1.3.3.jar",
+      "sha256": "52f49993d4440d266fa3a077090e8091983cd1bda5942f176ae75f3e9e350779",
+      "size": 735744,
+      "modId": "platform"
+    },
+    {
+      "path": "mods/PlayerAnimationLibFabric-1.1.6+mc.1.21.1.jar",
+      "sha256": "876cd48293b580727ea35a708aa10c6a6f7f3e454a0ab68e7db30888a7ee9d79",
+      "size": 1154772,
+      "modId": "player_animation_library"
+    },
+    {
+      "path": "mods/proteccionspawn-1.0.0.jar",
+      "sha256": "4323640368846b97079bdf8a071aea3f8db6f960fb3a1cfef8e97540b54e9bf1",
+      "size": 27494,
+      "modId": "proteccionspawn"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
+      "size": 1507756,
+      "modId": "puzzleslib"
+    },
+    {
+      "path": "mods/pvptoggle-1.0.0.jar",
+      "sha256": "41f8e02819029ae082fbe54e7ad4d2fbb8e85468aa52a3ebcfefb8de9e683a16",
+      "size": 14128732,
+      "modId": "pvptoggle"
+    },
+    {
+      "path": "mods/recetario-1.0.0.jar",
+      "sha256": "3ed1efd3ab355a7d376abca11c72900f2bffcaac83971972db7fa751db0ced28",
+      "size": 636249,
+      "modId": "recetario"
+    },
+    {
+      "path": "mods/santa-npc-1.7.1.jar",
+      "sha256": "454f2b2d80f18808c3346e2466c5d9cd92c355362a4d61d9b83dd4833088532d",
+      "size": 815923,
+      "modId": "santa"
+    },
+    {
+      "path": "mods/servercore-fabric-1.5.19+1.21.1.jar",
+      "sha256": "be4540227b296d1d9435a20cb5df9bfabf9f0b150592740d2db6e8d5f8533d8d",
+      "size": 897353,
+      "modId": "servercore"
+    },
+    {
+      "path": "mods/ShadowGuard-0.0.1.jar",
+      "sha256": "22f53c1f5c8951ba7cd30533a4ea7e91aa06bb7dca08f24dfdce81ce0b941d17",
+      "size": 548473,
+      "modId": "shadowguard"
+    },
+    {
+      "path": "mods/SimplyTooltips-fabric-0.1.5.jar",
+      "sha256": "611c2fb043b5c4896c441d1099345767afcb368059b3b473d3c8a3eda920fc83",
+      "size": 5513375,
+      "modId": "simplytooltips"
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.4+mc1.21.1.jar",
+      "sha256": "42c36c7cb3084ac8038df5c946f0b4222e7b07499ee947c68c92adf52435936a",
+      "size": 472019,
+      "modId": "sodium-extra"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
+      "size": 1574609,
+      "modId": "sodium"
+    },
+    {
+      "path": "mods/spark-1.10.109-fabric.jar",
+      "sha256": "fafc121ac53dab1c32e74b7a1cae47d54435ba4cbeeda1180dc96675a7757047",
+      "size": 3609981,
+      "modId": "spark"
+    },
+    {
+      "path": "mods/txnilib-fabric-1.0.24-1.21.1.jar",
+      "sha256": "814ea0db4bddf0bbc7beb316490e5f709e067203bbe1b8780ef3b2dde267ccc3",
+      "size": 1303092,
+      "modId": "txnilib"
+    },
+    {
+      "path": "mods/vccontrol-1.0.0.jar",
+      "sha256": "558d93f7ddb5253c6390fe7914668315ab41a467ab040edf77f1abe21e84b733",
+      "size": 7272,
+      "modId": "vccontrol"
+    },
+    {
+      "path": "mods/veil-fabric-1.21.1-4.5.2.jar",
+      "sha256": "eea97bfec1547c95cd873a62e08b9fde7e0bc2dfe7137d2683325108ba59c92e",
+      "size": 3435939,
+      "modId": "veil"
+    },
+    {
+      "path": "mods/venta-1.0.0.jar",
+      "sha256": "a7744ac9537cc97f941e4f667e1a4d0ec5ce34f88792f6d64aaca4f76d431aa3",
+      "size": 206260,
+      "modId": "venta"
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.22 (1).jar",
+      "sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36",
+      "size": 5369475,
+      "modId": "voicechat"
+    },
+    {
+      "path": "mods/voicenpc-1.0.0.jar",
+      "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "size": 261
+    },
+    {
+      "path": "mods/warezdeath-menu-1_0_0.jar",
+      "sha256": "dbe375aca000d4146aa1a9883c51773ef7985af7720b47a7deccc685688e7eb0",
+      "size": 37350061,
+      "modId": "warezdeathmenu"
+    },
+    {
+      "path": "mods/warezdeath_title-1.0.0.jar",
+      "sha256": "d6be5c9f8ed28c8efd148ac3e3500e516f81d1eb292bcc478dba4d51795a1c86",
+      "size": 1010498,
+      "modId": "warezdeath_title"
+    },
+    {
+      "path": "mods/winterly-0.11.2+1.21.jar",
+      "sha256": "0c9e7beb141710c1bc274b4696298c66a084fc0d4b406a0211e76dcb0b75881f",
+      "size": 344339,
+      "modId": "winterly"
+    },
+    {
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "size": 6222854,
+      "modId": "worldedit"
+    },
+    {
+      "path": "mods/xercafood-1.21.1-1.0.2.jar",
+      "sha256": "65bb690b976d5f15588dc55058997d390c21af9027961a35e7598b024678a184",
+      "size": 1383669,
+      "modId": "xercafood"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "size": 1131265,
+      "modId": "yet_another_config_lib_v3"
+    }
+  ]
+}
